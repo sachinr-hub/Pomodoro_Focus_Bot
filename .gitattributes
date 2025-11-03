@@ -1,0 +1,5 @@
+* text=auto eol=lf
+
+# Treat UiPath XAML and JSON as text
+*.xaml text
+*.json text

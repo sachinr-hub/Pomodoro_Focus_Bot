@@ -1,0 +1,52 @@
+# UiPath Studio / Robot local caches and compiled artifacts
+.local/
+.objects/
+.project/
+.tmh/
+.entities/
+.templates/
+# Keep .settings directory, but ignore environment-specific subfolders
+.settings/Debug/
+.settings/Release/
+
+# Logs, temp, and backups
+*.log
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# IDE/editor
+.vscode/
+.idea/
+*.suo
+*.user
+*.userossc
+*.sln.iml
+
+# OneDrive sync leftovers
+*.lnk
+~$*
+
+# Packages and archives
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+*.nupkg
+
+# Node / Python (in case helpers are added later)
+node_modules/
+venv/
+.env
+
+# macOS (if opened on mac)
+.DS_Store
+.AppleDouble
+.LSOverride
